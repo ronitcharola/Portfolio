@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronit Charola | AI Engineer | Machine Learning Developer | GenAI Portfolio</title>
+    
+    <!-- SEO Optimization Meta Tags -->
+    <meta name="description" content="Portfolio of Ronit Charola, an AI Engineer and Machine Learning Developer specializing in Generative AI, RAG Systems, NLP, and intelligent software solutions.">
+    <meta name="keywords" content="AI Engineer, Machine Learning Engineer, Generative AI, LangChain, RAG, NLP, Python Developer, Frontend Developer, Deep Learning, Artificial Intelligence Portfolio">
+    <meta name="author" content="Ronit Charola">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ronit Charola | AI Engineer | Machine Learning Developer">
+    <meta property="og:description" content="Portfolio of Ronit Charola, an AI Engineer and Machine Learning Developer specializing in Generative AI, RAG Systems, NLP, and intelligent software solutions.">
+    
+    <!-- Google Fonts: Poppins for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Screen Content: Hidden during print -->
+    <div id="app-root">
+        <!-- Sticky Navigation Bar -->
+        <header class="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <span class="gradient-text">&lt;Ronit.AI/&gt;</span>
+                </a>
+                
+                <nav class="nav-menu" id="nav-menu">
+                    <ul>
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Menu">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Particle Background -->
+        <div class="canvas-container">
+            <canvas id="particle-canvas"></canvas>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="section-container hero-grid">
+                <div class="hero-info" data-animate="fade-right">
+                    <div class="badge-premium">
+                        <i class="fa-solid fa-sparkles"></i> Available for Internships & Full-Time Roles
+                    </div>
+                    <h1>Building Intelligent <span class="gradient-text">AI Solutions</span> for Real-World Problems</h1>
+                    <h2 class="subheadline">
+                        <span id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Final-year CSE (AI) student passionate about Machine Learning, Generative AI, NLP, and scalable software solutions. Experienced in building AI-powered applications using Python, LangChain, LLMs, and modern web technologies.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">
+                            <span class="btn-text">View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <button onclick="window.print()" class="btn btn-secondary">
+                            <span class="btn-text">Download Resume</span>
+                            <i class="fa-solid fa-download"></i>
+                        </button>
+                        <a href="#contact" class="btn btn-accent">
+                            <span class="btn-text">Contact Me</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual" data-animate="fade-left">
+                    <div class="visual-glowing-wrapper">
+                        <img src="assets/developer_illustration.png" alt="Ronit Charola - AI Developer Illustration" class="hero-img">
+                        <div class="glow-sphere sphere-indigo"></div>
+                        <div class="glow-sphere sphere-purple"></div>
+                        <div class="glow-sphere sphere-cyan"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card glass-card" data-animate="fade-right">
+                        <div class="about-card-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Academic & Interest Overview</h3>
+                        <p>
+                            I am <strong>Ronit Charola</strong>, a final-year Computer Science Engineering (Artificial Intelligence) student from <strong>Parul University</strong>. My primary interests lie in Machine Learning, Generative AI, Natural Language Processing, and Full-Stack Development.
+                        </p>
+                        <p>
+                            I enjoy transforming complex problems into intelligent solutions through AI-powered applications. My experience spans building Retrieval-Augmented Generation (RAG) systems, predictive machine learning models, and responsive web applications.
+                        </p>
+                    </div>
+                    <div class="about-card glass-card" data-animate="fade-left">
+                        <div class="about-card-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3>Philosophy & Growth</h3>
+                        <p>
+                            I continuously explore emerging technologies and focus on creating impactful products that solve real-world challenges. From fine-tuning LLMs to scaling responsive web frontends, my goal is to blend bleeding-edge intelligence with production-grade engineering.
+                        </p>
+                        <div class="about-details-list">
+                            <div class="about-detail-item">
+                                <span class="detail-label">Degree:</span>
+                                <span class="detail-val">B.Tech in CSE (Artificial Intelligence)</span>
+                            </div>
+                            <div class="about-detail-item">
+                                <span class="detail-label">University:</span>
+                                <span class="detail-val">Parul University</span>
+                            </div>
+                            <div class="about-detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-val">Gujarat, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-subtitle">What I Do</span>
+                    <h2 class="section-title">My Technical Arsenal</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- AI & Machine Learning -->
+                    <div class="skills-category-card glass-card" data-animate="fade-up">
+                        <div class="category-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>AI & Machine Learning</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Generative AI & LLMs</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>RAG Systems & Prompt Eng.</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Natural Language Processing (NLP)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Machine & Deep Learning</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="85"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Programming -->
+                    <div class="skills-category-card glass-card" data-animate="fade-up" data-delay="100">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="95"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>SQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML / CSS</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 0%;" data-percent="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks & Libraries -->
+                    <div class="skills-category-card glass-card" data-animate="fade-up" data-delay="200">
+                        <div class="category-header">
+                            <i class="fa-solid fa-cubes"></i>
+                            <h3>Frameworks & Libraries</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <span class="skill-chip">LangChain</span>
+                            <span class="skill-chip">LlamaIndex</span>
+                            <span class="skill-chip">TensorFlow</span>
+                            <span class="skill-chip">PyTorch</span>
+                            <span class="skill-chip">Scikit-Learn</span>
+                            <span class="skill-chip">Streamlit</span>
+                            <span class="skill-chip">Flask</span>
+                            <span class="skill-chip">React.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skills-category-card glass-card" data-animate="fade-up">
+                        <div class="category-header">
+                            <i class="fa-solid fa-database"></i>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <span class="skill-chip">MongoDB</span>
+                            <span class="skill-chip">ChromaDB</span>
+                            <span class="skill-chip">FAISS</span>
+                        </div>
+                    </div>
+
+                    <!-- Cloud & Deployment -->
+                    <div class="skills-category-card glass-card" data-animate="fade-up" data-delay="100">
+                        <div class="category-header">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                            <h3>Cloud & Deployment</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <span class="skill-chip">AWS EC2</span>
+                            <span class="skill-chip">AWS Lambda</span>
+                            <span class="skill-chip">Hugging Face Spaces</span>
+                            <span class="skill-chip">Docker</span>
+                            <span class="skill-chip">GitHub Actions</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skills-category-card glass-card" data-animate="fade-up" data-delay="200">
+                        <div class="category-header">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <h3>Tools & Environment</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <span class="skill-chip">Git & GitHub</span>
+                            <span class="skill-chip">VS Code</span>
+                            <span class="skill-chip">Jupyter Notebook</span>
+                            <span class="skill-chip">Google Colab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-subtitle">Real-World Builds</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-animate="fade-up" data-project-id="1">
+                        <div class="project-badge">RAG AI</div>
+                        <div class="project-content">
+                            <h3>AI PDF Chatbot</h3>
+                            <p class="project-subtitle">RAG-Based Conversational AI</p>
+                            <p class="project-summary">
+                                Developed an intelligent document question-answering platform capable of understanding multiple PDF documents using Retrieval-Augmented Generation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">LangChain</span>
+                                <span class="tag">FAISS</span>
+                                <span class="tag">Hugging Face</span>
+                                <span class="tag">Streamlit</span>
+                            </div>
+                            <button class="btn btn-card-detail open-modal-btn">
+                                <span>Read Case Study</span>
+                                <i class="fa-solid fa-square-arrow-up-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-animate="fade-up" data-delay="100" data-project-id="2">
+                        <div class="project-badge">Healthcare ML</div>
+                        <div class="project-content">
+                            <h3>Alzheimer's Prediction</h3>
+                            <p class="project-subtitle">Predictive Machine Learning</p>
+                            <p class="project-summary">
+                                Built a machine learning application that predicts Alzheimer's disease risk using clinical and genetic patient data.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Scikit-Learn</span>
+                                <span class="tag">Logistic Regression</span>
+                                <span class="tag">ADNI Dataset</span>
+                                <span class="tag">Streamlit</span>
+                            </div>
+                            <button class="btn btn-card-detail open-modal-btn">
+                                <span>Read Case Study</span>
+                                <i class="fa-solid fa-square-arrow-up-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-animate="fade-up" data-delay="200" data-project-id="3">
+                        <div class="project-badge">NLP Classifier</div>
+                        <div class="project-content">
+                            <h3>Fake News Detector</h3>
+                            <p class="project-subtitle">Natural Language Processing</p>
+                            <p class="project-summary">
+                                Created a Natural Language Processing application capable of identifying fake and real news articles with performance visualization.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">NLP</span>
+                                <span class="tag">TF-IDF</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Streamlit</span>
+                            </div>
+                            <button class="btn btn-card-detail open-modal-btn">
+                                <span>Read Case Study</span>
+                                <i class="fa-solid fa-square-arrow-up-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-subtitle">Professional Journey</span>
+                    <h2 class="section-title">Work Experience</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item" data-animate="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Frontend Developer Intern</h3>
+                                    <h4 class="company">NGage Studios</h4>
+                                </div>
+                                <span class="timeline-date">3 Months</span>
+                            </div>
+                            <ul class="timeline-duties">
+                                <li>Developed responsive, interactive web interfaces matching premium design guidelines.</li>
+                                <li>Implemented responsive layouts ensuring pixel-perfect display across mobile and desktop devices.</li>
+                                <li>Optimized frontend assets and performance, reducing load latency.</li>
+                                <li>Collaborated closely with visual designers and core development teams.</li>
+                                <li>Debugged, refactored, and maintained production-level web applications.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section id="certifications" class="cert-achieve-section">
+            <div class="section-container cert-achieve-grid">
+                <!-- Certifications -->
+                <div class="certifications-col" data-animate="fade-right">
+                    <div class="section-header align-left">
+                        <span class="section-subtitle">Credentials</span>
+                        <h2 class="section-title">Certifications</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    <div class="cert-list">
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h3>NPTEL Internet of Things</h3>
+                                <p class="cert-meta">NPTEL | Year: 2025</p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h3>Frontend Web Development Certification</h3>
+                                <p class="cert-meta">NGage Studios | Year: 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="achievements-col" data-animate="fade-left">
+                    <div class="section-header align-left">
+                        <span class="section-subtitle">Milestones</span>
+                        <h2 class="section-title">Key Achievements</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    <div class="achieve-list">
+                        <div class="achieve-card glass-card">
+                            <div class="achieve-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <p>Built multiple end-to-end artificial intelligence projects and deployment pipelines.</p>
+                        </div>
+                        <div class="achieve-card glass-card">
+                            <div class="achieve-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <p>Developed Retrieval-Augmented Generation systems integrating vector search and LLMs.</p>
+                        </div>
+                        <div class="achieve-card glass-card">
+                            <div class="achieve-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <p>Deployed AI models and predictive web dashboards directly on Hugging Face Spaces.</p>
+                        </div>
+                        <div class="achieve-card glass-card">
+                            <div class="achieve-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <p>Gained practical workspace industry experience through frontend development internship.</p>
+                        </div>
+                        <div class="achieve-card glass-card">
+                            <div class="achieve-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <p>Established a strong technical foundation in deep learning, regression, and prompt engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulated GitHub Contribution Section -->
+        <section id="github-section" class="github-section">
+            <div class="section-container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-subtitle">Open Source Activity</span>
+                    <h2 class="section-title">GitHub Contributions</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="github-contrib-container glass-card" data-animate="fade-up">
+                    <div class="github-header">
+                        <div class="git-user-info">
+                            <i class="fa-brands fa-github git-icon"></i>
+                            <div>
+                                <h3>github.com/ronitcharola</h3>
+                                <p>Contributions in the last year</p>
+                            </div>
+                        </div>
+                        <div class="git-stats">
+                            <span class="stat-badge"><strong id="total-contributions">1,482</strong> Contributions</span>
+                            <span class="stat-badge"><strong id="active-days">284</strong> Active Days</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Simulated Graph Grid -->
+                    <div class="github-graph-scroll-wrapper">
+                        <div class="github-graph" id="github-graph">
+                            <!-- Populated dynamically by script.js -->
+                        </div>
+                    </div>
+
+                    <div class="github-legend">
+                        <span>Less</span>
+                        <span class="legend-cell color-0"></span>
+                        <span class="legend-cell color-1"></span>
+                        <span class="legend-cell color-2"></span>
+                        <span class="legend-cell color-3"></span>
+                        <span class="legend-cell color-4"></span>
+                        <span>More</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Let's Build Something Amazing Together</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-panel" data-animate="fade-right">
+                        <div class="contact-item-card glass-card">
+                            <div class="contact-icon-wrapper">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-text-wrapper">
+                                <p class="contact-label">Email Me</p>
+                                <a href="mailto:ronitcharola9@gmail.com" class="contact-link">ronitcharola9@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item-card glass-card">
+                            <div class="contact-icon-wrapper">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </div>
+                            <div class="contact-text-wrapper">
+                                <p class="contact-label">LinkedIn</p>
+                                <a href="https://linkedin.com/in/ronitcharola" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/ronitcharola</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item-card glass-card">
+                            <div class="contact-icon-wrapper">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <div class="contact-text-wrapper">
+                                <p class="contact-label">GitHub</p>
+                                <a href="https://github.com/ronitcharola" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/ronitcharola</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel glass-card" data-animate="fade-left">
+                        <form id="contact-form" autocomplete="on">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Hi Ronit, let's talk about a new project..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span class="btn-text">Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="section-container footer-content">
+                <p>&copy; 2026 Ronit Charola. Built with passion & precision.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/ronitcharola" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/ronitcharola" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:ronitcharola9@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Case Study / Project Modal Overlay -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+        <div class="modal-card glass-card">
+            <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-content-area">
+                <!-- Inject project details here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- PRINT RESUME CONTAINER: Styled explicitly in CSS for standard Letter/A4 printing -->
+    <div id="resume-print-layout">
+        <header class="resume-header">
+            <div>
+                <h1>Ronit Charola</h1>
+                <p class="resume-sub">Computer Science Engineering (AI) Student | AI/ML & Web Developer</p>
+            </div>
+            <div class="resume-meta-contact">
+                <p><i class="fa-solid fa-envelope"></i> ronitcharola9@gmail.com</p>
+                <p><i class="fa-brands fa-linkedin"></i> linkedin.com/in/ronitcharola</p>
+                <p><i class="fa-brands fa-github"></i> github.com/ronitcharola</p>
+            </div>
+        </header>
+
+        <section class="resume-print-section">
+            <h2 class="resume-print-title">Education</h2>
+            <div class="resume-print-item">
+                <div class="resume-print-item-header">
+                    <strong>B.Tech in Computer Science Engineering (Artificial Intelligence)</strong>
+                    <span>Parul University</span>
+                </div>
+                <p>Final-year undergraduate pursuing specialized curriculum in Machine Learning, Generative AI, and Neural Networks.</p>
+            </div>
+        </section>
+
+        <section class="resume-print-section">
+            <h2 class="resume-print-title">Professional Experience</h2>
+            <div class="resume-print-item">
+                <div class="resume-print-item-header">
+                    <strong>Frontend Developer Intern</strong>
+                    <span>NGage Studios | 3 Months</span>
+                </div>
+                <ul>
+                    <li>Developed responsive web interfaces using CSS and modern UI designs.</li>
+                    <li>Optimized website performance and debugged interface errors across mobile and desktop viewpoints.</li>
+                    <li>Collaborated in agile team environments to deploy updates.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="resume-print-section">
+            <h2 class="resume-print-title">Projects</h2>
+            <div class="resume-print-item">
+                <div class="resume-print-item-header">
+                    <strong>AI PDF Chatbot (RAG-Based Conversational AI)</strong>
+                    <span>LangChain, FAISS, Streamlit</span>
+                </div>
+                <p>Developed an intelligent document question-answering platform capable of understanding multiple PDF documents. Integrated Hugging Face Embeddings with a vector store for natural language queries.</p>
+            </div>
+            <div class="resume-print-item">
+                <div class="resume-print-item-header">
+                    <strong>Alzheimer's Disease Prediction System</strong>
+                    <span>Scikit-Learn, Logistic Regression, Streamlit</span>
+                </div>
+                <p>Built a diagnostic machine learning application using clinical and genetic patient factors from the ADNI dataset to classify early Alzheimer's disease risks.</p>
+            </div>
+            <div class="resume-print-item">
+                <div class="resume-print-item-header">
+                    <strong>Fake News Detection System</strong>
+                    <span>NLP, TF-IDF, Python, Streamlit</span>
+                </div>
+                <p>Created a natural language classifier that preprocesses news texts, utilizes machine learning classifiers, and displays metrics on a performance analytics dashboard.</p>
+            </div>
+        </section>
+
+        <section class="resume-print-section">
+            <h2 class="resume-print-title">Technical Skills</h2>
+            <div class="resume-skills-print-grid">
+                <p><strong>AI & ML:</strong> Machine Learning, Deep Learning, NLP, Generative AI, RAG Systems, Prompt Engineering</p>
+                <p><strong>Languages:</strong> Python, JavaScript, SQL, HTML, CSS</p>
+                <p><strong>Frameworks:</strong> LangChain, LlamaIndex, TensorFlow, PyTorch, Scikit-Learn, Streamlit, Flask, React.js</p>
+                <p><strong>Databases & Tools:</strong> MongoDB, ChromaDB, FAISS, Docker, AWS EC2, AWS Lambda, Git, GitHub</p>
+            </div>
+        </section>
+
+        <section class="resume-print-section">
+            <h2 class="resume-print-title">Certifications & Achievements</h2>
+            <ul>
+                <li>NPTEL Internet of Things Certification (2025)</li>
+                <li>Frontend Web Development Certification (2026)</li>
+                <li>Successfully deployed multiple end-to-end AI applications on Hugging Face Spaces.</li>
+                <li>Gained practical industrial experience through frontend development internship.</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
